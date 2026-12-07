@@ -1,0 +1,19 @@
+# Snyk (https://snyk.io) policy file.
+#
+# Every ignore here MUST carry a reason and an expiry date. When an ignore
+# expires, the weekly scan turns red again and the finding is re-assessed.
+version: v1.25.1
+ignore:
+  SNYK-PYTHON-HTTPX-23352778:
+    - '*':
+        reason: >-
+          CVE-2026-142228, data amplification via stacked Content-Encoding.
+          Every httpx release is affected (incl. 0.29.0); the fix is on
+          encode/httpx master but not yet released, so there is no version to
+          upgrade to. Exploiting it needs a malicious server, and the proxy
+          only talks to Microsoft endpoints (Business Central API and Entra ID)
+          over TLS. Remove this ignore and bump httpx as soon as a fixed
+          release ships.
+        expires: 2027-01-07T00:00:00.000Z
+        created: 2026-12-07T00:00:00.000Z
+patch: {}
