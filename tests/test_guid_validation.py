@@ -7,7 +7,8 @@ import pytest
 from bc_mcp_proxy.__main__ import _guid_problem, main
 from bc_mcp_proxy.config import ProxyConfig
 
-GOOD = "d03a7984-401f-4c99-9644-83fbaaede76e"
+# A made-up GUID; it contains letters so the uppercase test means something.
+GOOD = "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d"
 
 
 def test_valid_guids_pass() -> None:
