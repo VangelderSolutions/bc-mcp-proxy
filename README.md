@@ -547,6 +547,21 @@ One appointment (online or on-site), configuration done, MCP working in your pro
 
 ---
 
+## Disclaimer
+
+This software is provided **"as is"**, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall the authors or copyright holders, including Vangelder Solutions, be liable for any claim, damages or other liability arising from, out of or in connection with the software or its use. The binding text is the MIT licence in [`LICENSE`](LICENSE); this section only restates it in plain words.
+
+In practice, this means:
+
+- **You decide whether it fits your situation.** Test the proxy in a Business Central sandbox before you connect it to a production environment.
+- **AI output can be wrong.** The AI client can misread data, draw incorrect conclusions or propose the wrong action. Check answers and changes before you rely on them.
+- **Actions are yours.** Everything the AI client does through this proxy (reading, creating, changing, deleting or posting records) runs under the signed-in user's identity and Business Central permissions. Limit those permissions and the MCP configuration to what the user really needs.
+- **Data handling depends on your AI provider.** See [`NOTICE.md`](NOTICE.md) for how your choice of AI client and subscription affects privacy.
+
+Paid products and services from Vangelder Solutions (such as BC MCP Pro, MCP Guard and setup assistance) are governed by their own terms, not by this section.
+
+---
+
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
