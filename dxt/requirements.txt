@@ -27,7 +27,7 @@ charset-normalizer==3.5.1
     # via requests
 click==8.5.0
     # via uvicorn
-cryptography==50.0.1
+cryptography==50.0.2
     # via
     #   -r dxt/requirements.in
     #   msal
@@ -77,11 +77,11 @@ pyjwt==2.15.1
     #   -r dxt/requirements.in
     #   mcp
     #   msal
-python-dotenv==1.2.3
+python-dotenv==1.2.4
     # via
     #   -r dxt/requirements.in
     #   pydantic-settings
-python-multipart==0.0.32
+python-multipart==0.0.34
     # via
     #   -r dxt/requirements.in
     #   mcp
@@ -100,7 +100,7 @@ rpds-py==0.30.0
     #   referencing
 sse-starlette==3.4.11
     # via mcp
-starlette==1.6.0
+starlette==1.10.0
     # via
     #   -r dxt/requirements.in
     #   mcp
